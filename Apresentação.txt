@@ -1,5 +1,12 @@
 Apresentação
+
 Bem-vindo ao Guia do Calouro!
+
 Nome: Julio César Silva Castro
 Curso: Engenharia de Software
 Objetivo: Organizar informações úteis para estudante iniciantes.
+
+Dicas:
+1. Organize seus horários de estudo.
+2. Tire dúvidas com professores e colegas.
+3. Faça cópias de segurança dos seus trabalhos.
